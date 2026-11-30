@@ -1,64 +1,667 @@
-```html
-<!-- WEEKLY TASKS -->
-<section id="tasks">
-  <div class="container">
-    <div class="section-heading">
-      <span class="eyebrow">Progress journal</span>
-      <h2>Weekly learning <span class="gradient-text">tasks</span></h2>
-      <p class="section-intro">
-        My weekly activities, career preparation, projects, and learning progress.
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mary Akhila | AI Portfolio</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #080d1b;
+      color: #f5f7ff;
+      line-height: 1.7;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .container {
+      width: 88%;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    header {
+      background: #10182b;
+      border-bottom: 1px solid #26334c;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    nav {
+      min-height: 75px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    .logo {
+      color: #55e5e5;
+      font-size: 24px;
+      font-weight: bold;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 22px;
+      list-style: none;
+      flex-wrap: wrap;
+    }
+
+    .nav-links a {
+      color: #c1c9da;
+      font-size: 14px;
+    }
+
+    .nav-links a:hover {
+      color: #55e5e5;
+    }
+
+    .hero {
+      min-height: 620px;
+      display: flex;
+      align-items: center;
+      background:
+        radial-gradient(circle at 80% 20%, #38245c 0, transparent 35%),
+        radial-gradient(circle at 15% 85%, #123d4a 0, transparent 35%),
+        #080d1b;
+    }
+
+    .hero-content {
+      max-width: 750px;
+      padding: 80px 0;
+    }
+
+    .eyebrow {
+      color: #55e5e5;
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      font-size: 13px;
+      font-weight: bold;
+    }
+
+    h1 {
+      font-size: clamp(42px, 7vw, 75px);
+      line-height: 1.15;
+      margin: 20px 0;
+    }
+
+    .gradient {
+      background: linear-gradient(90deg, #55e5e5, #ad8bff);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .hero p {
+      color: #b6c1d5;
+      font-size: 18px;
+      max-width: 650px;
+    }
+
+    .buttons {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-top: 30px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 22px;
+      border-radius: 7px;
+      font-weight: bold;
+      font-size: 14px;
+      border: 1px solid #55e5e5;
+      transition: 0.3s;
+    }
+
+    .btn-primary {
+      background: #55e5e5;
+      color: #08111b;
+    }
+
+    .btn-outline {
+      color: #55e5e5;
+    }
+
+    .btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 25px #55e5e522;
+    }
+
+    section {
+      padding: 85px 0;
+      scroll-margin-top: 80px;
+    }
+
+    .section-heading {
+      margin-bottom: 35px;
+    }
+
+    .section-heading h2 {
+      font-size: clamp(30px, 5vw, 43px);
+      margin: 8px 0;
+    }
+
+    .section-intro {
+      color: #aebbd0;
+      max-width: 700px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 22px;
+    }
+
+    .card {
+      background: #111b30;
+      border: 1px solid #27334c;
+      border-radius: 13px;
+      padding: 26px;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      border-color: #55e5e5;
+    }
+
+    .card h3 {
+      font-size: 19px;
+      margin: 12px 0;
+    }
+
+    .card p, .card li {
+      color: #b5c0d3;
+      font-size: 14px;
+    }
+
+    .card ul {
+      padding-left: 20px;
+      margin: 14px 0;
+    }
+
+    .tag {
+      display: inline-block;
+      padding: 5px 11px;
+      border-radius: 20px;
+      color: #55e5e5;
+      background: #55e5e51a;
+      font-size: 12px;
+      margin-bottom: 8px;
+    }
+
+    .task-date {
+      color: #55e5e5;
+      font-weight: bold;
+      font-size: 13px;
+    }
+
+    .certificate-btn {
+      display: inline-block;
+      padding: 9px 15px;
+      margin-top: 12px;
+      border: 1px solid #55e5e5;
+      color: #55e5e5;
+      background: transparent;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 13px;
+      font-weight: bold;
+    }
+
+    .certificate-btn:hover {
+      background: #55e5e5;
+      color: #08111b;
+    }
+
+    .contact-box {
+      background: #111b30;
+      border: 1px solid #27334c;
+      border-radius: 13px;
+      padding: 30px;
+    }
+
+    .contact-box p {
+      color: #b5c0d3;
+      margin: 12px 0;
+    }
+
+    .contact-box a {
+      color: #55e5e5;
+    }
+
+    .note {
+      margin-top: 25px;
+      color: #aebbd0;
+      font-size: 14px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 28px;
+      border-top: 1px solid #27334c;
+      color: #aebbd0;
+      font-size: 13px;
+    }
+
+    /* Certificate popup */
+    .modal {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 999;
+      background: rgba(0,0,0,0.92);
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+    }
+
+    .modal.show {
+      display: flex;
+    }
+
+    .modal-content {
+      background: #111b30;
+      border: 1px solid #394765;
+      border-radius: 12px;
+      padding: 20px;
+      max-width: 900px;
+      width: 100%;
+      max-height: 90vh;
+      position: relative;
+      text-align: center;
+    }
+
+    .modal-content img {
+      max-width: 100%;
+      max-height: 75vh;
+      object-fit: contain;
+      display: block;
+      margin: auto;
+    }
+
+    .close-modal {
+      position: absolute;
+      right: 12px;
+      top: 4px;
+      font-size: 32px;
+      color: white;
+      border: none;
+      background: transparent;
+      cursor: pointer;
+    }
+
+    @media(max-width: 700px) {
+      nav {
+        justify-content: center;
+        padding: 15px 0;
+      }
+
+      .nav-links {
+        justify-content: center;
+        gap: 13px;
+      }
+
+      .hero {
+        min-height: 520px;
+      }
+
+      section {
+        padding: 60px 0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVIGATION -->
+  <header>
+    <nav class="container">
+      <a href="#home" class="logo">Mary Akhila.</a>
+
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certifications">Certificates</a></li>
+        <li><a href="#tasks">Weekly Tasks</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HOME -->
+  <section class="hero" id="home">
+    <div class="container">
+      <div class="hero-content">
+        <span class="eyebrow">Welcome to my portfolio</span>
+
+        <h1>
+          Hi, I'm <span class="gradient">Mary Akhila</span>
+        </h1>
+
+        <p>AI Enthusiast | Student | Future AI Professional</p>
+
+        <p style="margin-top:15px">
+          I am passionate about Artificial Intelligence, technology,
+          and developing practical solutions through continuous learning.
+        </p>
+
+        <div class="buttons">
+          <a href="#projects" class="btn btn-primary">Explore My Work</a>
+          <a href="#contact" class="btn btn-outline">Contact Me</a>
+          <a href="cv.pdf" target="_blank" rel="noopener noreferrer"
+             class="btn btn-outline">View My CV ↗</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="container">
+      <div class="section-heading">
+        <span class="eyebrow">Get to know me</span>
+        <h2>About <span class="gradient">Me</span></h2>
+        <p class="section-intro">
+          My education, interests, and career goals.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>My Background</h3>
+        <p>
+          I am Mary Akhila, an AI enthusiast and student currently
+          pursuing a Master's in Computer Systems at Riga Nordic
+          University, Latvia. I am interested in Artificial Intelligence,
+          machine learning, computer systems, and technology.
+        </p>
+
+        <br>
+
+        <h3>My Career Goal</h3>
+        <p>
+          My goal is to improve my technical and professional skills,
+          gain practical experience, and build a successful career
+          in Artificial Intelligence.
+        </p>
+
+        <br>
+
+        <span class="tag">Artificial Intelligence</span>
+        <span class="tag">Computer Systems</span>
+        <span class="tag">Machine Learning</span>
+        <span class="tag">Problem Solving</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="container">
+      <div class="section-heading">
+        <span class="eyebrow">What I have been building</span>
+        <h2>My <span class="gradient">Projects</span></h2>
+        <p class="section-intro">
+          Practical work demonstrating my interest in AI and technology.
+        </p>
+      </div>
+
+      <div class="cards">
+        <article class="card">
+          <span class="tag">Artificial Intelligence</span>
+          <h3>AI Employee Approval System</h3>
+          <p>
+            An AI-based employee approval system designed to support
+            an employee approval workflow.
+          </p>
+
+          <a class="certificate-btn"
+             href="https://ai-approval-systems-j3jtgub8kiapjt6r8s9xqn.streamlit.app/#ai-employee-approval-sywhy"
+             target="_blank" rel="noopener noreferrer">
+            View Live Project ↗
+          </a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS -->
+  <section id="certifications">
+    <div class="container">
+      <div class="section-heading">
+        <span class="eyebrow">Learning achievements</span>
+        <h2>My <span class="gradient">Certifications</span></h2>
+        <p class="section-intro">
+          My certificates and achievements in Artificial Intelligence.
+          Click the button to view each certificate.
+        </p>
+      </div>
+
+      <div class="cards">
+
+        <article class="card">
+          <span class="tag">IBM</span>
+          <h3>AI Fundamentals: Foundations for Understanding AI</h3>
+          <p>Learning the foundations of Artificial Intelligence.</p>
+          <button class="certificate-btn"
+            onclick="openCertificate('ai-fundamentals.webp.jpg')">
+            View Certificate
+          </button>
+        </article>
+
+        <article class="card">
+          <span class="tag">IBM</span>
+          <h3>AI Fundamentals: Language and Vision in AI</h3>
+          <p>Exploring language and vision technologies in AI.</p>
+          <button class="certificate-btn"
+            onclick="openCertificate('ai-language.webp.jpg')">
+            View Certificate
+          </button>
+        </article>
+
+        <article class="card">
+          <span class="tag">AI Learning</span>
+          <h3>AI Literacy</h3>
+          <p>Understanding AI concepts and responsible AI use.</p>
+          <button class="certificate-btn"
+            onclick="openCertificate('ai-literacy.webp.jpg')">
+            View Certificate
+          </button>
+        </article>
+
+        <article class="card">
+          <span class="tag">AI Applications</span>
+          <h3>AI-Enabled Applications for Customer Service</h3>
+          <p>Learning about AI applications in customer service.</p>
+          <button class="certificate-btn"
+            onclick="openCertificate('ai-customerservice.webp.jpg')">
+            View Certificate
+          </button>
+        </article>
+
+        <article class="card">
+          <span class="tag">Artificial Intelligence</span>
+          <h3>Artificial Intelligence Fundamentals</h3>
+          <p>Building foundational knowledge of AI.</p>
+          <button class="certificate-btn"
+            onclick="openCertificate('ai-fundam.webp.jpg')">
+            View Certificate
+          </button>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- WEEKLY LEARNING TASKS -->
+  <section id="tasks">
+    <div class="container">
+      <div class="section-heading">
+        <span class="eyebrow">Progress journal</span>
+        <h2>Weekly Learning <span class="gradient">Tasks</span></h2>
+        <p class="section-intro">
+          My weekly activities, career preparation, projects,
+          and learning progress.
+        </p>
+      </div>
+
+      <div class="cards">
+
+        <article class="card">
+          <div class="task-date">30 September 2026</div>
+          <h3>Profile & Project Idea</h3>
+
+          <ul>
+            <li>Prepared my CV using Europass.</li>
+            <li>Created and updated my LinkedIn profile.</li>
+            <li>Created my GitHub profile and portfolio website.</li>
+            <li>Prepared a personal introduction video.</li>
+            <li>Developed and presented an AI project idea.</li>
+          </ul>
+
+          <a class="certificate-btn"
+             href="cv.pdf"
+             target="_blank" rel="noopener noreferrer">
+            View CV ↗
+          </a>
+        </article>
+
+        <article class="card">
+          <div class="task-date">07 October 2026</div>
+          <h3>Job Preparation & Certifications</h3>
+
+          <ul>
+            <li>Researched relevant job opportunities.</li>
+            <li>Selected a suitable job posting.</li>
+            <li>Prepared a professional cover letter.</li>
+            <li>Completed IBM AI Fundamentals learning certifications.</li>
+            <li>Improved my professional profile and career skills.</li>
+          </ul>
+
+          <a class="certificate-btn"
+             href="cover%20letter.docx.pdf"
+             target="_blank" rel="noopener noreferrer">
+            View Cover Letter ↗
+          </a>
+        </article>
+
+      </div>
+
+      <p class="note">
+        More weekly activities and learning reflections will be added over time.
       </p>
     </div>
+  </section>
 
-    <div class="cards">
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-heading">
+        <span class="eyebrow">Let's connect</span>
+        <h2>Contact <span class="gradient">Me</span></h2>
+        <p class="section-intro">
+          Feel free to connect with me for opportunities and collaborations.
+        </p>
+      </div>
 
-      <!-- WEEK 01 -->
-      <article class="card">
-        <div class="task-date">30 September 2026</div>
-        <h3>Profile & Project Idea</h3>
+      <div class="contact-box">
+        <h3>Mary Akhila</h3>
 
-        <ul>
-          <li>Prepared my CV using Europass.</li>
-          <li>Created and updated my LinkedIn profile.</li>
-          <li>Created my GitHub profile and portfolio website.</li>
-          <li>Prepared a personal introduction video.</li>
-          <li>Developed and presented an AI project idea.</li>
-        </ul>
+        <p>
+          GitHub:
+          <a href="https://github.com/maryakhila"
+             target="_blank" rel="noopener noreferrer">
+            github.com/maryakhila
+          </a>
+        </p>
 
-        <a class="certificate-btn"
-           href="cv.pdf"
-           target="_blank"
-           rel="noopener noreferrer">
-          View CV ↗
-        </a>
-      </article>
-
-      <!-- WEEK 02 -->
-      <article class="card">
-        <div class="task-date">07 October 2026</div>
-        <h3>Job Preparation & Certifications</h3>
-
-        <ul>
-          <li>Researched relevant job opportunities.</li>
-          <li>Selected a suitable job posting.</li>
-          <li>Prepared a professional cover letter.</li>
-          <li>Completed IBM AI Fundamentals learning certifications.</li>
-          <li>Improved my professional profile and career skills.</li>
-        </ul>
-
-        <a class="certificate-btn"
-           href="cover letter.docx.pdf"
-           target="_blank"
-           rel="noopener noreferrer">
-          View Cover Letter ↗
-        </a>
-      </article>
-
+        <p>Email: Add your email address here</p>
+        <p>LinkedIn: Add your LinkedIn profile link here</p>
+      </div>
     </div>
+  </section>
 
-    <p class="note">
-      More weekly activities and learning reflections will be added over time.
-    </p>
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 Mary Akhila. All rights reserved.</p>
+    <p>Designed with passion for Artificial Intelligence.</p>
+  </footer>
+
+  <!-- CERTIFICATE MODAL -->
+  <div class="modal" id="certificateModal"
+       role="dialog" aria-modal="true"
+       aria-label="Certificate preview">
+
+    <div class="modal-content">
+      <button class="close-modal"
+              onclick="closeCertificate()"
+              aria-label="Close">&times;</button>
+
+      <img id="certificateImage" src="" alt="Certificate">
+
+      <p id="certificateError"
+         style="display:none;color:#ffaaaa;margin-top:15px">
+        Certificate image not found. Please check the filename.
+      </p>
+    </div>
   </div>
-</section>
-```
+
+  <!-- JAVASCRIPT -->
+  <script>
+    const modal = document.getElementById("certificateModal");
+    const certificateImage = document.getElementById("certificateImage");
+    const certificateError = document.getElementById("certificateError");
+
+    function openCertificate(fileName) {
+      certificateError.style.display = "none";
+      certificateImage.style.display = "block";
+      certificateImage.src = fileName;
+      modal.classList.add("show");
+      document.body.style.overflow = "hidden";
+    }
+
+    function closeCertificate() {
+      modal.classList.remove("show");
+      certificateImage.src = "";
+      document.body.style.overflow = "";
+    }
+
+    certificateImage.onerror = function() {
+      certificateImage.style.display = "none";
+      certificateError.style.display = "block";
+    };
+
+    modal.addEventListener("click", function(event) {
+      if (event.target === modal) {
+        closeCertificate();
+      }
+    });
+
+    document.addEventListener("keydown", function(event) {
+      if (event.key === "Escape") {
+        closeCertificate();
+      }
+    });
+  </script>
+
+</body>
+</html>
