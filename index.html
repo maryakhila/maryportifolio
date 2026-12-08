@@ -217,6 +217,7 @@
       display: inline-block;
       padding: 9px 15px;
       margin-top: 12px;
+      margin-right: 5px;
       border: 1px solid #55e5e5;
       color: #55e5e5;
       background: transparent;
@@ -224,6 +225,7 @@
       cursor: pointer;
       font-size: 13px;
       font-weight: bold;
+      transition: 0.3s;
     }
 
     .certificate-btn:hover {
@@ -261,7 +263,7 @@
       font-size: 13px;
     }
 
-    /* Certificate popup */
+    /* Preview modals */
     .modal {
       display: none;
       position: fixed;
@@ -297,6 +299,15 @@
       margin: auto;
     }
 
+    .ppt-frame {
+      width: 100%;
+      height: 75vh;
+      border: none;
+      border-radius: 8px;
+      background: white;
+      margin-top: 20px;
+    }
+
     .close-modal {
       position: absolute;
       right: 12px;
@@ -306,6 +317,7 @@
       border: none;
       background: transparent;
       cursor: pointer;
+      z-index: 2;
     }
 
     @media(max-width: 700px) {
@@ -326,6 +338,10 @@
       section {
         padding: 60px 0;
       }
+
+      .ppt-frame {
+        height: 65vh;
+      }
     }
   </style>
 </head>
@@ -342,7 +358,6 @@
         <li><a href="#about">About</a></li>
         <li><a href="#projects">Projects</a></li>
         <li><a href="#certifications">Certificates</a></li>
-        <li><a href="#presentations">PowerPoint</a></li>
         <li><a href="#tasks">Weekly Tasks</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
@@ -453,7 +468,7 @@
         <h2>My <span class="gradient">Certifications</span></h2>
         <p class="section-intro">
           My certificates and achievements in Artificial Intelligence.
-          Click the button to view each certificate.
+          Click the buttons to view each certificate or its related PPT.
         </p>
       </div>
 
@@ -463,9 +478,15 @@
           <span class="tag">IBM</span>
           <h3>AI Fundamentals: Foundations for Understanding AI</h3>
           <p>Learning the foundations of Artificial Intelligence.</p>
+
           <button class="certificate-btn"
             onclick="openCertificate('ai-fundamentals.webp.jpg')">
             View Certificate
+          </button>
+
+          <button class="certificate-btn"
+            onclick="openPPT('ppt1.pptx')">
+            View PPT
           </button>
         </article>
 
@@ -473,9 +494,15 @@
           <span class="tag">IBM</span>
           <h3>AI Fundamentals: Language and Vision in AI</h3>
           <p>Exploring language and vision technologies in AI.</p>
+
           <button class="certificate-btn"
             onclick="openCertificate('ai-language.webp.jpg')">
             View Certificate
+          </button>
+
+          <button class="certificate-btn"
+            onclick="openPPT('ppt2.pptx')">
+            View PPT
           </button>
         </article>
 
@@ -483,9 +510,15 @@
           <span class="tag">AI Learning</span>
           <h3>AI Literacy</h3>
           <p>Understanding AI concepts and responsible AI use.</p>
+
           <button class="certificate-btn"
             onclick="openCertificate('ai-literacy.webp.jpg')">
             View Certificate
+          </button>
+
+          <button class="certificate-btn"
+            onclick="openPPT('ppt3.pptx')">
+            View PPT
           </button>
         </article>
 
@@ -493,9 +526,15 @@
           <span class="tag">AI Applications</span>
           <h3>AI-Enabled Applications for Customer Service</h3>
           <p>Learning about AI applications in customer service.</p>
+
           <button class="certificate-btn"
             onclick="openCertificate('ai-customerservice.webp.jpg')">
             View Certificate
+          </button>
+
+          <button class="certificate-btn"
+            onclick="openPPT('ppt4.pptx')">
+            View PPT
           </button>
         </article>
 
@@ -503,9 +542,15 @@
           <span class="tag">Artificial Intelligence</span>
           <h3>Artificial Intelligence Fundamentals</h3>
           <p>Building foundational knowledge of AI.</p>
+
           <button class="certificate-btn"
             onclick="openCertificate('ai-fundam.webp.jpg')">
             View Certificate
+          </button>
+
+          <button class="certificate-btn"
+            onclick="openPPT('ppt5.pptx')">
+            View PPT
           </button>
         </article>
 
@@ -513,60 +558,16 @@
           <span class="tag">AI Prompt Engineering</span>
           <h3>Craft Precise Prompts for AI Models</h3>
           <p>Learning to create clear and effective prompts for AI models.</p>
+
           <button class="certificate-btn"
             onclick="openCertificate('craft-precise-prompts.jpg')">
             View Certificate
           </button>
-        </article>
 
-      </div>
-    </div>
-  </section>
-
-  <!-- POWERPOINT PRESENTATIONS -->
-  <section id="presentations">
-    <div class="container">
-      <div class="section-heading">
-        <span class="eyebrow">My academic work</span>
-        <h2>My <span class="gradient">PowerPoint Slides</span></h2>
-        <p class="section-intro">
-          Explore my PowerPoint presentations and academic work.
-        </p>
-      </div>
-
-      <div class="cards">
-
-        <article class="card">
-          <span class="tag">PowerPoint 01</span>
-          <h3>Presentation 1</h3>
-          <p>View my first PowerPoint presentation.</p>
-          <a class="certificate-btn"
-             href="https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fmaryakhila.github.io%2Fmaryportifolio%2Fppt1.pptx"
-             target="_blank" rel="noopener noreferrer">
-            View PPT ↗
-          </a>
-        </article>
-
-        <article class="card">
-          <span class="tag">PowerPoint 02</span>
-          <h3>Presentation 2</h3>
-          <p>View my second PowerPoint presentation.</p>
-          <a class="certificate-btn"
-             href="https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fmaryakhila.github.io%2Fmaryportifolio%2Fppt2.pptx"
-             target="_blank" rel="noopener noreferrer">
-            View PPT ↗
-          </a>
-        </article>
-
-        <article class="card">
-          <span class="tag">PowerPoint 03</span>
-          <h3>Presentation 3</h3>
-          <p>View my third PowerPoint presentation.</p>
-          <a class="certificate-btn"
-             href="https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fmaryakhila.github.io%2Fmaryportifolio%2Fppt3.pptx"
-             target="_blank" rel="noopener noreferrer">
-            View PPT ↗
-          </a>
+          <button class="certificate-btn"
+            onclick="openPPT('ppt6.pptx')">
+            View PPT
+          </button>
         </article>
 
       </div>
@@ -686,11 +687,39 @@
     </div>
   </div>
 
+  <!-- POWERPOINT PREVIEW MODAL -->
+  <div class="modal" id="pptModal"
+       role="dialog" aria-modal="true"
+       aria-label="PowerPoint preview">
+
+    <div class="modal-content">
+      <button class="close-modal"
+              onclick="closePPT()"
+              aria-label="Close">&times;</button>
+
+      <iframe
+        id="pptFrame"
+        class="ppt-frame"
+        src=""
+        title="PowerPoint presentation"
+        allowfullscreen>
+      </iframe>
+
+      <p style="color:#b5c0d3;margin-top:12px;font-size:13px">
+        If the presentation does not load, check that the PPT file is
+        uploaded and publicly accessible.
+      </p>
+    </div>
+  </div>
+
   <!-- JAVASCRIPT -->
   <script>
     const modal = document.getElementById("certificateModal");
     const certificateImage = document.getElementById("certificateImage");
     const certificateError = document.getElementById("certificateError");
+
+    const pptModal = document.getElementById("pptModal");
+    const pptFrame = document.getElementById("pptFrame");
 
     function openCertificate(fileName) {
       certificateError.style.display = "none";
@@ -711,15 +740,40 @@
       certificateError.style.display = "block";
     };
 
+    function openPPT(fileName) {
+      const pptURL = new URL(fileName, window.location.href).href;
+
+      const viewerURL =
+        "https://view.officeapps.live.com/op/embed.aspx?src=" +
+        encodeURIComponent(pptURL);
+
+      pptFrame.src = viewerURL;
+      pptModal.classList.add("show");
+      document.body.style.overflow = "hidden";
+    }
+
+    function closePPT() {
+      pptModal.classList.remove("show");
+      pptFrame.src = "";
+      document.body.style.overflow = "";
+    }
+
     modal.addEventListener("click", function(event) {
       if (event.target === modal) {
         closeCertificate();
       }
     });
 
+    pptModal.addEventListener("click", function(event) {
+      if (event.target === pptModal) {
+        closePPT();
+      }
+    });
+
     document.addEventListener("keydown", function(event) {
       if (event.key === "Escape") {
         closeCertificate();
+        closePPT();
       }
     });
   </script>
