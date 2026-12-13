@@ -264,6 +264,7 @@
     }
 
     /* Preview modals */
+
     .modal {
       display: none;
       position: fixed;
@@ -289,6 +290,7 @@
       max-height: 90vh;
       position: relative;
       text-align: center;
+      overflow-y: auto;
     }
 
     .modal-content img {
@@ -306,6 +308,17 @@
       border-radius: 8px;
       background: white;
       margin-top: 20px;
+    }
+
+    /* VIDEO PLAYER */
+
+    .video-player {
+      width: 100%;
+      max-height: 70vh;
+      margin-top: 20px;
+      border-radius: 8px;
+      background: black;
+      display: block;
     }
 
     .close-modal {
@@ -342,6 +355,10 @@
       .ppt-frame {
         height: 65vh;
       }
+
+      .video-player {
+        max-height: 60vh;
+      }
     }
   </style>
 </head>
@@ -349,6 +366,7 @@
 <body>
 
   <!-- NAVIGATION -->
+
   <header>
     <nav class="container">
       <a href="#home" class="logo">Mary Akhila.</a>
@@ -365,9 +383,11 @@
   </header>
 
   <!-- HOME -->
+
   <section class="hero" id="home">
     <div class="container">
       <div class="hero-content">
+
         <span class="eyebrow">Welcome to my portfolio</span>
 
         <h1>
@@ -383,17 +403,22 @@
 
         <div class="buttons">
           <a href="#projects" class="btn btn-primary">Explore My Work</a>
+
           <a href="#contact" class="btn btn-outline">Contact Me</a>
+
           <a href="cv.pdf" target="_blank" rel="noopener noreferrer"
              class="btn btn-outline">View My CV ↗</a>
         </div>
+
       </div>
     </div>
   </section>
 
   <!-- ABOUT -->
+
   <section id="about">
     <div class="container">
+
       <div class="section-heading">
         <span class="eyebrow">Get to know me</span>
         <h2>About <span class="gradient">Me</span></h2>
@@ -403,22 +428,25 @@
       </div>
 
       <div class="card">
+
         <h3>My Background</h3>
+
         <p style="text-align: justify;">
           Hello! I'm Mary Akhila, a technology enthusiast with a diverse background in business management, computer systems, and digital technologies. I hold an MBA from Riga Nordic University and a dual degree in MCA. Currently based in Latvia, I am passionate about exploring the intersection of technology, business, and innovation, with a growing interest in Artificial Intelligence and Machine Learning.
 
-My professional journey has given me experience across various fields, including web development, digital marketing, sales, business development, and team management. I have also worked in sportswear production, where I focus on quality control, maintaining product standards, and ensuring customer satisfaction. These experiences have helped me develop strong analytical, problem-solving, communication, leadership, and organisational skills.
+          My professional journey has given me experience across various fields, including web development, digital marketing, sales, business development, and team management. I have also worked in sportswear production, where I focus on quality control, maintaining product standards, and ensuring customer satisfaction. These experiences have helped me develop strong analytical, problem-solving, communication, leadership, and organisational skills.
 
-With a combination of technical knowledge and business understanding, I enjoy learning new technologies, adapting to challenges, and finding practical solutions to real-world problems. I am particularly interested in Artificial Intelligence, Machine Learning, Computer Systems, and emerging technologies that have the potential to transform businesses and everyday life.
+          With a combination of technical knowledge and business understanding, I enjoy learning new technologies, adapting to challenges, and finding practical solutions to real-world problems. I am particularly interested in Artificial Intelligence, Machine Learning, Computer Systems, and emerging technologies that have the potential to transform businesses and everyday life.
         </p>
 
         <br>
 
         <h3>My Career Goal</h3>
+
         <p style="text-align: justify;">
           My goal is to continuously strengthen my technical and professional skills, gain hands-on experience in emerging technologies, and build a rewarding career in the field of Artificial Intelligence. I aspire to contribute to innovative projects, collaborate with talented professionals, and use my knowledge of technology and business to create meaningful solutions.
 
-I believe in continuous learning, personal growth, and embracing new opportunities. I am always excited to connect, collaborate, and explore possibilities that help me grow both professionally and personally.
+          I believe in continuous learning, personal growth, and embracing new opportunities. I am always excited to connect, collaborate, and explore possibilities that help me grow both professionally and personally.
         </p>
 
         <br>
@@ -427,13 +455,16 @@ I believe in continuous learning, personal growth, and embracing new opportuniti
         <span class="tag">Computer Systems</span>
         <span class="tag">Machine Learning</span>
         <span class="tag">Problem Solving</span>
+
       </div>
     </div>
   </section>
 
   <!-- PROJECTS -->
+
   <section id="projects">
     <div class="container">
+
       <div class="section-heading">
         <span class="eyebrow">What I have been building</span>
         <h2>My <span class="gradient">Projects</span></h2>
@@ -443,10 +474,14 @@ I believe in continuous learning, personal growth, and embracing new opportuniti
       </div>
 
       <div class="cards">
+
         <article class="card">
+
           <span class="tag">NoiseWatchh</span>
           <span class="tag">Mini Project</span>
+
           <h3>A quieter community starts here.</h3>
+
           <p>
             Report noise concerns, follow their progress and help build a more peaceful community.
           </p>
@@ -456,24 +491,29 @@ I believe in continuous learning, personal growth, and embracing new opportuniti
              target="_blank" rel="noopener noreferrer">
             View Live Project ↗
           </a>
-         
-<a class="certificate-btn"
-   href="https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fmaryakhila.github.io%2Fmaryportifolio%2FNoiseWatchh.pptx"
-   target="_blank"
-   rel="noopener noreferrer">
-   View PPT ↗
-</a>
+
+          <a class="certificate-btn"
+             href="https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fmaryakhila.github.io%2Fmaryportifolio%2FNoiseWatchh.pptx"
+             target="_blank"
+             rel="noopener noreferrer">
+            View PPT ↗
+          </a>
+
         </article>
+
       </div>
     </div>
   </section>
 
   <!-- CERTIFICATIONS -->
+
   <section id="certifications">
     <div class="container">
+
       <div class="section-heading">
         <span class="eyebrow">Learning achievements</span>
         <h2>My <span class="gradient">Certifications</span></h2>
+
         <p class="section-intro">
           My certificates and achievements in Artificial Intelligence.
           Click the buttons to view each certificate or its related PPT.
@@ -482,9 +522,14 @@ I believe in continuous learning, personal growth, and embracing new opportuniti
 
       <div class="cards">
 
+        <!-- CERTIFICATE 1 - WITH VIDEO PRESENTATION -->
+
         <article class="card">
+
           <span class="tag">Foundations of AI</span>
+
           <h3>AI Fundamentals: Foundations for Understanding AI</h3>
+
           <p>Learning the foundations of Artificial Intelligence.</p>
 
           <button class="certificate-btn"
@@ -496,11 +541,24 @@ I believe in continuous learning, personal growth, and embracing new opportuniti
             onclick="openPPT('ppt1.pptx')">
             View PPT
           </button>
+
+          <!-- NEW VIDEO BUTTON -->
+
+          <button class="certificate-btn"
+            onclick="openVideo('ppt video1.mp4')">
+            View Video Presentation ▶
+          </button>
+
         </article>
 
+        <!-- CERTIFICATE 2 -->
+
         <article class="card">
+
           <span class="tag">Vision in AI</span>
+
           <h3>AI Fundamentals: Language and Vision in AI</h3>
+
           <p>Exploring language and vision technologies in AI.</p>
 
           <button class="certificate-btn"
@@ -512,11 +570,17 @@ I believe in continuous learning, personal growth, and embracing new opportuniti
             onclick="openPPT('ppt2.pptx')">
             View PPT
           </button>
+
         </article>
 
+        <!-- CERTIFICATE 3 -->
+
         <article class="card">
+
           <span class="tag">AI Learning</span>
+
           <h3>AI Literacy</h3>
+
           <p>Understanding AI concepts and responsible AI use.</p>
 
           <button class="certificate-btn"
@@ -528,11 +592,17 @@ I believe in continuous learning, personal growth, and embracing new opportuniti
             onclick="openPPT('ppt3.pptx')">
             View PPT
           </button>
+
         </article>
 
+        <!-- CERTIFICATE 4 -->
+
         <article class="card">
+
           <span class="tag">AI Applications</span>
+
           <h3>AI-Enabled Applications for Customer Service</h3>
+
           <p>Learning about AI applications in customer service.</p>
 
           <button class="certificate-btn"
@@ -544,11 +614,17 @@ I believe in continuous learning, personal growth, and embracing new opportuniti
             onclick="openPPT('ppt4.pptx')">
             View PPT
           </button>
+
         </article>
 
+        <!-- CERTIFICATE 5 -->
+
         <article class="card">
+
           <span class="tag">Artificial Intelligence</span>
+
           <h3>Artificial Intelligence Fundamentals</h3>
+
           <p>Building foundational knowledge of AI.</p>
 
           <button class="certificate-btn"
@@ -560,11 +636,17 @@ I believe in continuous learning, personal growth, and embracing new opportuniti
             onclick="openPPT('ppt5.pptx')">
             View PPT
           </button>
+
         </article>
 
+        <!-- CERTIFICATE 6 -->
+
         <article class="card">
+
           <span class="tag">AI Prompt Engineering</span>
+
           <h3>Craft Precise Prompts for AI Models</h3>
+
           <p>Learning to create clear and effective prompts for AI models.</p>
 
           <button class="certificate-btn"
@@ -576,11 +658,19 @@ I believe in continuous learning, personal growth, and embracing new opportuniti
             onclick="openPPT('ppt6.pptx')">
             View PPT
           </button>
+
         </article>
+
+        <!-- CERTIFICATE 7 -->
+
         <article class="card">
+
           <span class="tag">Emerging Tech</span>
+
           <h3>Explore Emerging Tech</h3>
-          <p>Learning five key emerging technologies </p>
+
+          <p>Learning five key emerging technologies.</p>
+
           <button class="certificate-btn"
             onclick="openCertificate('emerging-tech.jpg')">
             View Certificate
@@ -590,11 +680,21 @@ I believe in continuous learning, personal growth, and embracing new opportuniti
             onclick="openPPT('ppt7.pptx')">
             View PPT
           </button>
+
         </article>
- <article class="card">
+
+        <!-- CERTIFICATE 8 -->
+
+        <article class="card">
+
           <span class="tag">AI Essentials</span>
+
           <h3>Generative AI Essentials: Using LLMs to Work with Data</h3>
-          <p>learning how to use Generative AI and IBM Granite for data analysis. </p>
+
+          <p>
+            Learning how to use Generative AI and IBM Granite for data analysis.
+          </p>
+
           <button class="certificate-btn"
             onclick="openCertificate('certf8.jpg')">
             View Certificate
@@ -604,11 +704,21 @@ I believe in continuous learning, personal growth, and embracing new opportuniti
             onclick="openPPT('ppt8.pptx')">
             View PPT
           </button>
+
         </article>
- <article class="card">
+
+        <!-- CERTIFICATE 9 -->
+
+        <article class="card">
+
           <span class="tag">Generative AI</span>
+
           <h3>Getting Started with Generative AI</h3>
-          <p>learning the fundamentals of Generative AI, its ethical considerations, and how to use IBM Granite large language models effectively.</p>
+
+          <p>
+            Learning the fundamentals of Generative AI, its ethical considerations, and how to use IBM Granite large language models effectively.
+          </p>
+
           <button class="certificate-btn"
             onclick="openCertificate('certf9.jpg')">
             View Certificate
@@ -618,11 +728,21 @@ I believe in continuous learning, personal growth, and embracing new opportuniti
             onclick="openPPT('ppt9.pptx')">
             View PPT
           </button>
+
         </article>
+
+        <!-- CERTIFICATE 10 -->
+
         <article class="card">
+
           <span class="tag">Agentic AI</span>
+
           <h3>Make Agentic AI Work for You</h3>
-          <p>learning about AI agents, RAG, and multiagent systems to understand how they improve automation, productivity, and problem-solving in real-world applications.</p>
+
+          <p>
+            Learning about AI agents, RAG, and multiagent systems to understand how they improve automation, productivity, and problem-solving in real-world applications.
+          </p>
+
           <button class="certificate-btn"
             onclick="openCertificate('certf10.jpg')">
             View Certificate
@@ -632,11 +752,21 @@ I believe in continuous learning, personal growth, and embracing new opportuniti
             onclick="openPPT('ppt11.pptx')">
             View PPT
           </button>
+
         </article>
+
+        <!-- CERTIFICATE 11 -->
+
         <article class="card">
+
           <span class="tag">AI Outputs</span>
+
           <h3>Retrieval-Augmented Generation for Enhanced AI Outputs</h3>
-          <p>Learn to implement document-based RAG system to enhance LLM responses and Integrate dynamic knowledge sources to enhance RAG output quality</p>
+
+          <p>
+            Learn to implement document-based RAG system to enhance LLM responses and integrate dynamic knowledge sources to enhance RAG output quality.
+          </p>
+
           <button class="certificate-btn"
             onclick="openCertificate('ppt11.jpg')">
             View Certificate
@@ -646,17 +776,23 @@ I believe in continuous learning, personal growth, and embracing new opportuniti
             onclick="openPPT('ppt11.pptx')">
             View PPT
           </button>
+
         </article>
+
       </div>
     </div>
   </section>
 
   <!-- WEEKLY LEARNING TASKS -->
+
   <section id="tasks">
     <div class="container">
+
       <div class="section-heading">
         <span class="eyebrow">Progress journal</span>
+
         <h2>Weekly Learning <span class="gradient">Tasks</span></h2>
+
         <p class="section-intro">
           My weekly activities, career preparation, projects,
           and learning progress.
@@ -665,47 +801,48 @@ I believe in continuous learning, personal growth, and embracing new opportuniti
 
       <div class="cards">
 
-       
-<article class="card">
-  
-  <h3>Profile & Project Idea</h3>
-
-  <ul>
-    <li>Prepared my CV using Europass.</li>
-    <li>Created and updated my LinkedIn profile.</li>
-    <li>Created my GitHub profile and portfolio website.</li>
-  </ul>
-
-  <a class="certificate-btn"
-     href="cv.pdf"
-     target="_blank" rel="noopener noreferrer">
-    View CV ↗
-  </a>
-
-  <a class="certificate-btn"
-     href="https://www.linkedin.com/in/mary-akhila-882898211/"
-     target="_blank" rel="noopener noreferrer">
-    in &nbsp; View LinkedIn Profile ↗
-  </a>
-
-  <a class="certificate-btn"
-     href="https://github.com/maryakhila"
-     target="_blank" rel="noopener noreferrer">
-    <i class="fa-brands fa-github"></i>
-    View GitHub Profile ↗
-  </a>
-</article>
-
+        <!-- PROFILE AND PROJECT -->
 
         <article class="card">
-         
+
+          <h3>Profile & Project Idea</h3>
+
+          <ul>
+            <li>Prepared my CV using Europass.</li>
+            <li>Created and updated my LinkedIn profile.</li>
+            <li>Created my GitHub profile and portfolio website.</li>
+          </ul>
+
+          <a class="certificate-btn"
+             href="cv.pdf"
+             target="_blank" rel="noopener noreferrer">
+            View CV ↗
+          </a>
+
+          <a class="certificate-btn"
+             href="https://www.linkedin.com/in/mary-akhila-882898211/"
+             target="_blank" rel="noopener noreferrer">
+            in &nbsp; View LinkedIn Profile ↗
+          </a>
+
+          <a class="certificate-btn"
+             href="https://github.com/maryakhila"
+             target="_blank" rel="noopener noreferrer">
+            View GitHub Profile ↗
+          </a>
+
+        </article>
+
+        <!-- JOB PREPARATION -->
+
+        <article class="card">
+
           <h3>Job Preparation</h3>
 
           <ul>
             <li>Researched relevant job opportunities.</li>
             <li>Selected a suitable job posting.</li>
             <li>Prepared a professional cover letter.</li>
-
           </ul>
 
           <a class="certificate-btn"
@@ -713,78 +850,98 @@ I believe in continuous learning, personal growth, and embracing new opportuniti
              target="_blank" rel="noopener noreferrer">
             View Cover Letter ↗
           </a>
+
         </article>
- <article class="card">
-          
-          <h3>Create one Ai agent</h3>
+
+        <!-- AI AGENT -->
+
+        <article class="card">
+
+          <h3>Create one AI agent</h3>
 
           <ul>
             <li>AI Employee Approval System</li>
-            <p>An AI-based employee approval system designed to support an employee approval workflow</p>
-
           </ul>
+
+          <p>
+            An AI-based employee approval system designed to support an employee approval workflow.
+          </p>
 
           <a class="certificate-btn"
              href="https://ai-approval-systems-j3jtgub8kiapjt6r8s9xqn.streamlit.app/"
              target="_blank" rel="noopener noreferrer">
             View App ↗
           </a>
+
         </article>
+
       </div>
 
       <p class="note">
         More weekly activities and learning reflections will be added over time.
       </p>
+
     </div>
   </section>
 
   <!-- CONTACT -->
+
   <section id="contact">
     <div class="container">
+
       <div class="section-heading">
+
         <span class="eyebrow">Let's connect</span>
+
         <h2>Contact <span class="gradient">Me</span></h2>
+
         <p class="section-intro">
           Feel free to connect with me for opportunities and collaborations.
         </p>
+
       </div>
 
       <div class="contact-box">
+
         <h3>Mary Akhila</h3>
 
-       <p>
-  GitHub:
-  <a href="https://github.com/maryakhila"
-     target="_blank" rel="noopener noreferrer">
-    Visit My GitHub
-  </a>
-</p>
+        <p>
+          GitHub:
+          <a href="https://github.com/maryakhila"
+             target="_blank" rel="noopener noreferrer">
+            Visit My GitHub
+          </a>
+        </p>
 
         <p>Email: maryakhila1996@gmail.com</p>
 
         <p>
-  LinkedIn:
-  <a href="https://www.linkedin.com/in/mary-akhila-882898211/"
-     target="_blank" rel="noopener noreferrer">
-    Visit My LinkedIn
-  </a>
-</p>
-              </div>
+          LinkedIn:
+          <a href="https://www.linkedin.com/in/mary-akhila-882898211/"
+             target="_blank" rel="noopener noreferrer">
+            Visit My LinkedIn
+          </a>
+        </p>
+
+      </div>
     </div>
   </section>
 
   <!-- FOOTER -->
+
   <footer>
     <p>© 2026 Mary Akhila. All rights reserved.</p>
     <p>Designed with passion for Artificial Intelligence.</p>
   </footer>
 
   <!-- CERTIFICATE MODAL -->
+
   <div class="modal" id="certificateModal"
        role="dialog" aria-modal="true"
        aria-label="Certificate preview">
 
     <div class="modal-content">
+
       <button class="close-modal"
               onclick="closeCertificate()"
               aria-label="Close">&times;</button>
@@ -795,15 +952,18 @@ I believe in continuous learning, personal growth, and embracing new opportuniti
          style="display:none;color:#ffaaaa;margin-top:15px">
         Certificate image not found. Please check the filename.
       </p>
+
     </div>
   </div>
 
   <!-- POWERPOINT PREVIEW MODAL -->
+
   <div class="modal" id="pptModal"
        role="dialog" aria-modal="true"
        aria-label="PowerPoint preview">
 
     <div class="modal-content">
+
       <button class="close-modal"
               onclick="closePPT()"
               aria-label="Close">&times;</button>
@@ -816,74 +976,202 @@ I believe in continuous learning, personal growth, and embracing new opportuniti
         allowfullscreen>
       </iframe>
 
-      
+    </div>
+  </div>
+
+  <!-- NEW VIDEO PRESENTATION MODAL -->
+
+  <div class="modal" id="videoModal"
+       role="dialog" aria-modal="true"
+       aria-label="Video presentation">
+
+    <div class="modal-content">
+
+      <button class="close-modal"
+              onclick="closeVideo()"
+              aria-label="Close">&times;</button>
+
+      <h3 style="margin-bottom:15px;">
+        AI Fundamentals - Video Presentation
+      </h3>
+
+      <video
+        id="videoPlayer"
+        class="video-player"
+        controls
+        playsinline
+        preload="metadata">
+
+        Your browser does not support video playback.
+
+      </video>
+
+      <p style="color:#aebbd0;font-size:13px;margin-top:12px;">
+        AI Fundamentals - Video Presentation
+      </p>
+
     </div>
   </div>
 
   <!-- JAVASCRIPT -->
-  <script>
-    const modal = document.getElementById("certificateModal");
-    const certificateImage = document.getElementById("certificateImage");
-    const certificateError = document.getElementById("certificateError");
 
-    const pptModal = document.getElementById("pptModal");
-    const pptFrame = document.getElementById("pptFrame");
+  <script>
+
+    // CERTIFICATE PREVIEW
+
+    const modal = document.getElementById("certificateModal");
+
+    const certificateImage =
+      document.getElementById("certificateImage");
+
+    const certificateError =
+      document.getElementById("certificateError");
 
     function openCertificate(fileName) {
+
       certificateError.style.display = "none";
+
       certificateImage.style.display = "block";
+
       certificateImage.src = fileName;
+
       modal.classList.add("show");
+
       document.body.style.overflow = "hidden";
     }
 
     function closeCertificate() {
+
       modal.classList.remove("show");
+
       certificateImage.src = "";
+
       document.body.style.overflow = "";
     }
 
     certificateImage.onerror = function() {
+
       certificateImage.style.display = "none";
+
       certificateError.style.display = "block";
     };
 
+
+    // POWERPOINT PREVIEW
+
+    const pptModal = document.getElementById("pptModal");
+
+    const pptFrame = document.getElementById("pptFrame");
+
     function openPPT(fileName) {
-      const pptURL = new URL(fileName, window.location.href).href;
+
+      const pptURL =
+        new URL(fileName, window.location.href).href;
 
       const viewerURL =
         "https://view.officeapps.live.com/op/embed.aspx?src=" +
         encodeURIComponent(pptURL);
 
       pptFrame.src = viewerURL;
+
       pptModal.classList.add("show");
+
       document.body.style.overflow = "hidden";
     }
 
     function closePPT() {
+
       pptModal.classList.remove("show");
+
       pptFrame.src = "";
+
       document.body.style.overflow = "";
     }
 
+
+    // VIDEO PRESENTATION
+
+    const videoModal =
+      document.getElementById("videoModal");
+
+    const videoPlayer =
+      document.getElementById("videoPlayer");
+
+    function openVideo(fileName) {
+
+      videoPlayer.src = fileName;
+
+      videoModal.classList.add("show");
+
+      document.body.style.overflow = "hidden";
+
+      // Play video when the button is clicked
+
+      videoPlayer.play().catch(function() {
+        // If autoplay is blocked, user can press Play.
+      });
+
+    }
+
+    function closeVideo() {
+
+      // Stop video when modal closes
+
+      videoPlayer.pause();
+
+      videoPlayer.removeAttribute("src");
+
+      videoPlayer.load();
+
+      videoModal.classList.remove("show");
+
+      document.body.style.overflow = "";
+    }
+
+
+    // CLOSE MODALS WHEN CLICKING OUTSIDE
+
     modal.addEventListener("click", function(event) {
+
       if (event.target === modal) {
         closeCertificate();
       }
+
     });
 
     pptModal.addEventListener("click", function(event) {
+
       if (event.target === pptModal) {
         closePPT();
       }
+
     });
 
-    document.addEventListener("keydown", function(event) {
-      if (event.key === "Escape") {
-        closeCertificate();
-        closePPT();
+    videoModal.addEventListener("click", function(event) {
+
+      if (event.target === videoModal) {
+        closeVideo();
       }
+
     });
+
+
+    // CLOSE MODALS USING ESCAPE KEY
+
+    document.addEventListener("keydown", function(event) {
+
+      if (event.key === "Escape") {
+
+        closeCertificate();
+
+        closePPT();
+
+        closeVideo();
+
+      }
+
+    });
+
   </script>
 
 </body>
